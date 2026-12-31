@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CurrencyAI datasets, exported models, and training checkpoints
+data/
+datasets/
+models/*.keras
+models/*.h5
+models/*.hdf5
+models/saved_model/
+models/checkpoints/
+checkpoints/
+*.ckpt
+*.weights.h5
+
+# Local application and experiment output
+gradio_cached_examples/
+outputs/
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Local environment and secrets
+.env.*
+!.env.example
