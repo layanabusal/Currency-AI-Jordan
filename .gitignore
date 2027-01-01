@@ -226,6 +226,7 @@ __marimo__/
 data/
 datasets/
 models/*.keras
+!models/currency_model.keras
 models/*.h5
 models/*.hdf5
 models/saved_model/
